@@ -1,0 +1,22 @@
+[package]
+name = "dns-lookup"
+version = "0.1.0"
+edition = "2021"
+description = "A small, readable DNS lookup CLI in Rust — dig-lite over UDP, TCP, and DoH."
+license = "MIT"
+
+[[bin]]
+name = "dns-lookup"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time"] }
+hickory-resolver = { version = "0.24", features = ["dns-over-https-rustls", "tokio-runtime"] }
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1
+opt-level = "z"
+panic = "abort"
