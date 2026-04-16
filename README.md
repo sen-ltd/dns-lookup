@@ -124,3 +124,10 @@ cargo test -- --ignored   # network tests against public DNS
 ## License
 
 MIT.
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://sen.ltd/portfolio/articles/dns-lookup/
+- 📝 dev.to: https://dev.to/sendotltd/writing-dig-in-500-lines-of-rust-with-hickory-resolver-the-trust-dns-successor-32dm
+<!-- /sen-publish:links -->
